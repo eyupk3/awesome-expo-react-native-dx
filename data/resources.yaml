@@ -2469,3 +2469,19 @@
     - dynamic-island
     - widgets
     - native
+- id: "native-animation-lotties"
+  name: "Native Animation Lotties"
+  url: "https://nativeanimation.com/lotties"
+  category: "Animation & Gestures"
+  subcategory: "Animation Libraries"
+  platform: "both"
+  type: "library"
+  description: "49 free MIT Lottie icons with named app states (loading, success, error), a themed player and Reduce Motion poses."
+  last_verified: "2026-12-05"
+  source_kind: "commercial"
+  license: "MIT"
+  maintained: "yes"
+  tags:
+    - lottie
+    - animation
+    - icons
