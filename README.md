@@ -14,7 +14,7 @@ This repository prioritizes clear grouping, practical DX value, and verified lin
 | [State & Data](#state--data) | 12 |
 | [Backend & Auth](#backend--auth) | 8 |
 | [UI & Styling](#ui--styling) | 14 |
-| [Animation & Gestures](#animation--gestures) | 6 |
+| [Animation & Gestures](#animation--gestures) | 7 |
 | [UX Libraries](#ux-libraries) | 8 |
 | [Forms & Validation](#forms--validation) | 7 |
 | [Media & Camera](#media--camera) | 6 |
@@ -217,13 +217,14 @@ Generated from `data/resources.yaml` via `npm run build:readme`.
 
 ## Animation & Gestures
 
-### Animation Libraries (3)
+### Animation Libraries (4)
 
 | Resource | Why it helps | Signals |
 | --- | --- | --- |
 | [Lottie React Native](https://github.com/lottie-react-native/lottie-react-native)<br>![GitHub stars](https://img.shields.io/github/stars/lottie-react-native/lottie-react-native?style=flat&logo=github&label=stars) | Render Lottie animations from Adobe After Effects in React Native applications. | ![platform: react-native](https://img.shields.io/static/v1?label=platform&message=react-native&color=6366f1) ![type: library](https://img.shields.io/static/v1?label=type&message=library&color=7c3aed) ![source: community](https://img.shields.io/static/v1?label=source&message=community&color=0284c7) ![maintained: yes](https://img.shields.io/static/v1?label=maintained&message=yes&color=16a34a)<br>Verified: 2026-03-04 · License: Apache-2.0 · Tags: `animation` `lottie` `ui` |
 | [Moti](https://github.com/nandorojo/moti)<br>![GitHub stars](https://img.shields.io/github/stars/nandorojo/moti?style=flat&logo=github&label=stars) | Reanimated-powered animation library with simple APIs for entrance, exit, and gesture motion. | ![platform: react-native](https://img.shields.io/static/v1?label=platform&message=react-native&color=6366f1) ![type: library](https://img.shields.io/static/v1?label=type&message=library&color=7c3aed) ![source: community](https://img.shields.io/static/v1?label=source&message=community&color=0284c7) ![maintained: yes](https://img.shields.io/static/v1?label=maintained&message=yes&color=16a34a)<br>Verified: 2026-03-04 · License: MIT · Tags: `animation` `reanimated` `ui` |
 | [React Native Reanimated](https://github.com/software-mansion/react-native-reanimated)<br>![GitHub stars](https://img.shields.io/github/stars/software-mansion/react-native-reanimated?style=flat&logo=github&label=stars) | Core animation library for React Native with performant UI-thread driven motion APIs. | ![platform: react-native](https://img.shields.io/static/v1?label=platform&message=react-native&color=6366f1) ![type: library](https://img.shields.io/static/v1?label=type&message=library&color=7c3aed) ![source: community](https://img.shields.io/static/v1?label=source&message=community&color=0284c7) ![maintained: yes](https://img.shields.io/static/v1?label=maintained&message=yes&color=16a34a)<br>Verified: 2026-03-04 · License: MIT · Tags: `animation` `performance` `reanimated` |
+| [Native Animation Lotties](https://nativeanimation.com/lotties) | 49 free MIT Lottie icons with named app states (loading, success, error), a themed player and Reduce Motion poses. | ![platform: both](https://img.shields.io/static/v1?label=platform&message=both&color=0ea5e9) ![type: library](https://img.shields.io/static/v1?label=type&message=library&color=7c3aed) ![source: commercial](https://img.shields.io/static/v1?label=source&message=commercial&color=a855f7) ![maintained: yes](https://img.shields.io/static/v1?label=maintained&message=yes&color=16a34a)<br>Verified: 2026-12-05 · License: MIT · Tags: `lottie` `animation` `icons` |
 
 ### Graphics & Rendering (2)
 
