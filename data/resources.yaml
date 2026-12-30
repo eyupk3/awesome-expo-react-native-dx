@@ -1200,6 +1200,23 @@
     - template
     - expo
     - production
+- id: "expo-onboarding-paywall-screens"
+  name: "Expo Onboarding and Paywall Screens"
+  url: "https://github.com/ChrisWu132/expo-onboarding-paywall-screens"
+  category: "Starter Kits & Templates"
+  subcategory: "Community Templates"
+  platform: "expo"
+  type: "template"
+  description: "An onboarding and a paywall screen for Expo in TypeScript, one file each. Copy them into your app and connect your own billing library."
+  last_verified: "2026-12-30"
+  source_kind: "commercial"
+  license: "Custom"
+  maintained: "yes"
+  tags:
+    - onboarding
+    - paywall
+    - typescript
+    - expo
 - id: "react-native-firebase-docs"
   name: "React Native Firebase Docs"
   url: "https://rnfirebase.io/"
